@@ -1,6 +1,8 @@
 # ⚔ Emberfall Tactics
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-turn--based%20tactics-e8b34b)](https://make.fun/c/best-turn-based-tactics-game-20261213-1600)
+[![make.fun · best-turn-based-tactics-game-20261213-1600](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/Mardanyxyz/emberfall-tactics-20261214/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/Mardanyxyz/emberfall-tactics-20261214/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
 [![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![no build step](https://img.shields.io/badge/build-none%20(static)-green)](#play)
 
